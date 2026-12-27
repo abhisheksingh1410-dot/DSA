@@ -837,6 +837,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0111-minimum-depth-of-binary-tree](https://github.com/abhisheksingh1410-dot/DSA/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0301-remove-invalid-parentheses](https://github.com/abhisheksingh1410-dot/DSA/tree/master/0301-remove-invalid-parentheses) |
 | [1267-count-servers-that-communicate](https://github.com/abhisheksingh1410-dot/DSA/tree/master/1267-count-servers-that-communicate) |
+| [1302-deepest-leaves-sum](https://github.com/abhisheksingh1410-dot/DSA/tree/master/1302-deepest-leaves-sum) |
 ## Combinatorics
 |  |
 | ------- |
@@ -854,6 +855,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0111-minimum-depth-of-binary-tree](https://github.com/abhisheksingh1410-dot/DSA/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0145-binary-tree-postorder-traversal](https://github.com/abhisheksingh1410-dot/DSA/tree/master/0145-binary-tree-postorder-traversal) |
 | [1267-count-servers-that-communicate](https://github.com/abhisheksingh1410-dot/DSA/tree/master/1267-count-servers-that-communicate) |
+| [1302-deepest-leaves-sum](https://github.com/abhisheksingh1410-dot/DSA/tree/master/1302-deepest-leaves-sum) |
 ## Union-Find
 |  |
 | ------- |
@@ -867,6 +869,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0111-minimum-depth-of-binary-tree](https://github.com/abhisheksingh1410-dot/DSA/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0145-binary-tree-postorder-traversal](https://github.com/abhisheksingh1410-dot/DSA/tree/master/0145-binary-tree-postorder-traversal) |
 | [0222-count-complete-tree-nodes](https://github.com/abhisheksingh1410-dot/DSA/tree/master/0222-count-complete-tree-nodes) |
+| [1302-deepest-leaves-sum](https://github.com/abhisheksingh1410-dot/DSA/tree/master/1302-deepest-leaves-sum) |
 | [2236-root-equals-sum-of-children](https://github.com/abhisheksingh1410-dot/DSA/tree/master/2236-root-equals-sum-of-children) |
 ## Binary Tree
 |  |
@@ -877,5 +880,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0111-minimum-depth-of-binary-tree](https://github.com/abhisheksingh1410-dot/DSA/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0145-binary-tree-postorder-traversal](https://github.com/abhisheksingh1410-dot/DSA/tree/master/0145-binary-tree-postorder-traversal) |
 | [0222-count-complete-tree-nodes](https://github.com/abhisheksingh1410-dot/DSA/tree/master/0222-count-complete-tree-nodes) |
+| [1302-deepest-leaves-sum](https://github.com/abhisheksingh1410-dot/DSA/tree/master/1302-deepest-leaves-sum) |
 | [2236-root-equals-sum-of-children](https://github.com/abhisheksingh1410-dot/DSA/tree/master/2236-root-equals-sum-of-children) |
 <!---LeetCode Topics End-->
